@@ -63,13 +63,9 @@ Kubernetes is used to manage and orchestrate containerized applications. It help
 Amazon Web Services provides cloud infrastructure for hosting and managing applications.
 
 **Planned Implementation:**
-- **Amazon VPC:** Create an isolated cloud network.
 - **Amazon S3:** Store application files and static website assets.
 - **Amazon EC2:** Launch virtual servers.
 - **Application Load Balancer:** Distribute incoming application traffic.
-- **Auto Scaling Group:** Automatically manage EC2 instance capacity.
-- **AWS CloudFormation:** Provision infrastructure using YAML templates.
-- **Amazon CloudWatch:** Monitor AWS resources, metrics and logs.
 
 **Project Files:** [View AWS Configuration](https://github.com/Mukarram-Gorepeerzade/aws-devops-capstone/tree/main/aws)
 
@@ -88,7 +84,6 @@ Amazon Web Services provides cloud infrastructure for hosting and managing appli
 | Container Orchestration | Kubernetes, Minikube |
 | Cloud Platform | Amazon Web Services |
 | Infrastructure as Code | AWS CloudFormation |
-| Monitoring | Amazon CloudWatch |
 | Web Server | Nginx |
 | Scripting | Shell Scripting, YAML |
 
@@ -99,7 +94,6 @@ Amazon Web Services provides cloud infrastructure for hosting and managing appli
 3. Automate the build and deployment process using Jenkins.
 4. Deploy and manage containers using Kubernetes.
 5. Provision cloud infrastructure using AWS CloudFormation.
-6. Monitor AWS resources using CloudWatch.
 
 ## Skills Demonstrated
 
