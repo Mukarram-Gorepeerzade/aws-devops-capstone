@@ -1,0 +1,16 @@
+services:
+  web:
+    image: mywebsite
+    build:
+      context: ..
+      dockerfile_inline: |
+        From nginx:alpine
+          Copy ../application/ /usr/share/nginx/html/ 
+          Expose 80
+          CMD ["nginx", "-g", "daemon off;"]
+    container_name: mywebsite-container
+    ports:
+     - "81:80"
+    restart: unless-stopped
+
+
